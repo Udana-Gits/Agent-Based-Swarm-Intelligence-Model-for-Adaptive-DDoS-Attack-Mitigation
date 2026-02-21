@@ -1,0 +1,114 @@
+# ============================================
+# CORE FRAMEWORK & SERVER
+# ============================================
+
+# FastAPI - Modern web framework for building APIs
+fastapi==0.109.2
+
+# Uvicorn - ASGI server with standard extras (watchfiles, websockets, httptools)
+uvicorn[standard]==0.27.1
+
+# WebSockets - WebSocket client & server library
+websockets==12.0
+
+# Pydantic - Data validation using Python type annotations
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# ============================================
+# SCIENTIFIC COMPUTING & VISUALIZATION
+# ============================================
+
+# NumPy - Fundamental package for scientific computing
+numpy==1.26.4
+
+# Matplotlib - Plotting and visualization library
+matplotlib==3.8.2
+
+# NetworkX - Network analysis and graph theory
+networkx==3.2.1
+
+# ============================================
+# ASYNC & CONCURRENCY
+# ============================================
+
+# Note: asyncio is built into Python 3.10+ standard library
+# No separate installation required
+
+# Additional async utilities
+aiofiles==23.2.1
+
+# ============================================
+# MACHINE LEARNING & DATA PROCESSING
+# ============================================
+
+# Pandas - Data manipulation and analysis
+pandas==2.2.0
+
+# Scikit-learn - Machine learning library
+scikit-learn==1.4.0
+
+# Seaborn - Statistical data visualization
+seaborn==0.13.2
+
+# ============================================
+# UTILITIES
+# ============================================
+
+# Python-dotenv - Environment variable management
+python-dotenv==1.0.1
+
+# Python-multipart - Form data parsing
+python-multipart==0.0.6
+
+# Python-json-logger - JSON logging
+python-json-logger==2.0.7
+
+# ============================================
+# TESTING
+# ============================================
+
+# Pytest - Testing framework
+pytest==8.0.0
+
+# Pytest-asyncio - Async support for pytest
+pytest-asyncio==0.23.4
+
+# HTTPX - HTTP client for testing FastAPI
+httpx==0.26.0
+
+# Pytest-cov - Code coverage plugin
+pytest-cov==4.1.0
+
+# ============================================
+# CODE QUALITY & FORMATTING
+# ============================================
+
+# Black - Code formatter
+black==24.1.1
+
+# Flake8 - Linting tool
+flake8==7.0.0
+
+# MyPy - Static type checker
+mypy==1.8.0
+
+# isort - Import sorting
+isort==5.13.2
+
+# ============================================
+# NOTES
+# ============================================
+
+# Python Version: 3.10+
+# All packages are compatible with Python 3.10, 3.11, and 3.12
+#
+# asyncio: Built into Python standard library (no installation needed)
+#
+# To install all dependencies:
+#   pip install -r requirements.txt
+#
+# To upgrade all packages:
+#   pip install --upgrade -r requirements.txt
+
+

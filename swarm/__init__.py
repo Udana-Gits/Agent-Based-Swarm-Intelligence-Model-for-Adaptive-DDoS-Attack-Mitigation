@@ -1,0 +1,4 @@
+"""
+Swarm Intelligence package initialization
+"""
+
